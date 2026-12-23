@@ -1,1 +1,0 @@
-<?xml-stylesheet type="text/xsl" href="data:text/xsl,<xsl:stylesheet xmlns:xsl='http://www.w3.org/1999/XSL/Transform'><xsl:template match='/'><script>alert('xss')</script></xsl:template></xsl:stylesheet>"?><r/>
